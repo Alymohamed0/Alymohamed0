@@ -8,13 +8,13 @@ I build Power BI dashboards that let people move from a national trend to a regi
 
 ### [Egypt Demographic Insights](https://alymohamed0.github.io/my-portfolio-/#portfolio)
 
-How do population patterns vary across Egypt, and how do they compare with economic indicators? I built a Power BI report with cross-filtering and drill-downs so readers can explore those questions by region.
+I built a Power BI report to compare population patterns across Egypt. Explore the breakdowns by age, gender and place of residence, or compare governorates across regions.
 
 <a href="https://alymohamed0.github.io/my-portfolio-/#portfolio"><img src="https://raw.githubusercontent.com/Alymohamed0/my-portfolio-/main/Projects/Screenshot%202025-08-16%20211947.png" alt="Overview of the Egypt demographic dashboard" width="49%"></a>
 <a href="https://raw.githubusercontent.com/Alymohamed0/my-portfolio-/main/Projects/Screenshot%202025-08-16%20212016.png"><img src="https://raw.githubusercontent.com/Alymohamed0/my-portfolio-/main/Projects/Screenshot%202025-08-16%20212016.png" alt="Regional comparison in the Egypt demographic dashboard" width="49%"></a>
 
-### [AquaGuard](https://github.com/Alymohamed0/AquaGuard)
+### [AI Wellness Guardian](https://alymohamed0.github.io/my-portfolio-/#depi)
 
-Detecting a water leak and locating it are two different tasks. This Python project explores both using simulated results from a scale model and compares a recovery version with the original system.
+Our DEPI team built a wellness app that brings together exercise, mood, sleep and nutrition. I worked on emotion recognition in text and pose tracking for exercise feedback.
 
-[Explore the project](https://github.com/Alymohamed0/AquaGuard)  ·  [View the portfolio source](https://github.com/Alymohamed0/my-portfolio-)
+[Open the app](https://depi-project-evxljr6suqta5fz9bcjmhn.streamlit.app/)  ·  [View the portfolio source](https://github.com/Alymohamed0/my-portfolio-)
