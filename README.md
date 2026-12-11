@@ -13,6 +13,12 @@ I built a Power BI report to compare population patterns across Egypt. Explore t
 <a href="https://alymohamed0.github.io/my-portfolio-/#portfolio"><img src="https://raw.githubusercontent.com/Alymohamed0/my-portfolio-/main/Projects/Screenshot%202025-08-16%20211947.png" alt="Overview of the Egypt demographic dashboard" width="49%"></a>
 <a href="https://raw.githubusercontent.com/Alymohamed0/my-portfolio-/main/Projects/Screenshot%202025-08-16%20212016.png"><img src="https://raw.githubusercontent.com/Alymohamed0/my-portfolio-/main/Projects/Screenshot%202025-08-16%20212016.png" alt="Regional comparison in the Egypt demographic dashboard" width="49%"></a>
 
+### [NYC Taxi Trip Duration](https://github.com/Alymohamed0/nyc-taxi-duration)
+
+I tested a gradient-boosted model on 234,136 trips from a later month. It reduced mean absolute error by **14.7%** against a distance and time baseline. The share of estimates within five minutes fell from 90% on short rides to 50% on rides of 10 km or more.
+
+[Try a route](https://alymohamed0.github.io/nyc-taxi-duration/)  ·  [Read the evaluation](https://github.com/Alymohamed0/nyc-taxi-duration#test-design)
+
 ### [AI Wellness Guardian](https://alymohamed0.github.io/my-portfolio-/#depi)
 
 Our DEPI team built a wellness app that brings together exercise, mood, sleep and nutrition. I worked on emotion recognition in text and pose tracking for exercise feedback.
