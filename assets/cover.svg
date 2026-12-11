@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="Ali Mohamed, Data Analyst and BI Developer">
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#081b2c"/><stop offset="1" stop-color="#0b3443"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#1c5260" stop-opacity="0"/><stop offset=".36" stop-color="#31bcb5"/><stop offset="1" stop-color="#9cf5d7"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="286" rx="22"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#96ded4" opacity=".24"/></pattern>
+</defs>
+<g clip-path="url(#frame)"><rect width="1200" height="286" fill="url(#bg)"/>
+<rect x="680" width="520" height="286" fill="url(#grid)"/>
+<path d="M 503 270 C 674 280, 680 37, 848 136 S 1030 210, 1240 14" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.36"/>
+<path d="M 503 266 C 674 274, 680 44, 848 140 S 1030 201, 1240 23" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.38"/>
+<path d="M 503 262 C 674 268, 680 51, 848 144 S 1030 192, 1240 32" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.40"/>
+<path d="M 503 258 C 674 262, 680 58, 848 148 S 1030 183, 1240 41" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.42"/>
+<path d="M 503 254 C 674 256, 680 65, 848 152 S 1030 174, 1240 50" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.43"/>
+<path d="M 503 250 C 674 250, 680 72, 848 156 S 1030 165, 1240 59" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.45"/>
+<path d="M 503 246 C 674 244, 680 79, 848 160 S 1030 156, 1240 68" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.47"/>
+<path d="M 503 242 C 674 238, 680 86, 848 164 S 1030 147, 1240 77" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.49"/>
+<path d="M 503 238 C 674 232, 680 93, 848 168 S 1030 138, 1240 86" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.51"/>
+<path d="M 503 234 C 674 226, 680 100, 848 172 S 1030 129, 1240 95" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.53"/>
+<path d="M 503 230 C 674 220, 680 107, 848 176 S 1030 120, 1240 104" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.55"/>
+<path d="M 503 226 C 674 214, 680 114, 848 180 S 1030 111, 1240 113" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.57"/>
+<path d="M 503 222 C 674 208, 680 121, 848 184 S 1030 102, 1240 122" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.58"/>
+<path d="M 503 218 C 674 202, 680 128, 848 188 S 1030 93, 1240 131" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.60"/>
+<path d="M 503 214 C 674 196, 680 135, 848 192 S 1030 84, 1240 140" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.62"/>
+<path d="M 503 210 C 674 190, 680 142, 848 196 S 1030 75, 1240 149" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.64"/>
+<path d="M 503 206 C 674 184, 680 149, 848 200 S 1030 66, 1240 158" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.66"/>
+<path d="M 503 202 C 674 178, 680 156, 848 204 S 1030 57, 1240 167" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.68"/>
+<path d="M 503 198 C 674 172, 680 163, 848 208 S 1030 48, 1240 176" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.70"/>
+<path d="M 503 194 C 674 166, 680 170, 848 212 S 1030 39, 1240 185" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.71"/>
+<path d="M 503 190 C 674 160, 680 177, 848 216 S 1030 30, 1240 194" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.73"/>
+<path d="M 503 186 C 674 154, 680 184, 848 220 S 1030 21, 1240 203" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.75"/>
+<path d="M 503 182 C 674 148, 680 191, 848 224 S 1030 12, 1240 212" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.77"/>
+<path d="M 503 178 C 674 142, 680 198, 848 228 S 1030 3, 1240 221" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.79"/>
+<path d="M 503 174 C 674 136, 680 205, 848 232 S 1030 -6, 1240 230" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.81"/>
+<path d="M 503 170 C 674 130, 680 212, 848 236 S 1030 -15, 1240 239" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.83"/>
+<path d="M 503 166 C 674 124, 680 219, 848 240 S 1030 -24, 1240 248" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.85"/>
+<path d="M 503 162 C 674 118, 680 226, 848 244 S 1030 -33, 1240 257" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.86"/>
+<path d="M 503 158 C 674 112, 680 233, 848 248 S 1030 -42, 1240 266" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.88"/>
+<path d="M 503 154 C 674 106, 680 240, 848 252 S 1030 -51, 1240 275" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.90"/>
+<path d="M 503 150 C 674 100, 680 247, 848 256 S 1030 -60, 1240 284" fill="none" stroke="url(#line)" stroke-width="1.8" opacity="0.92"/>
+<path d="M 676 231 L 785 151 L 896 172 L 1011 74 L 1129 97 L 1220 21" fill="none" stroke="#ffbc6b" stroke-width="3"/>
+<circle cx="676" cy="231" r="7" stroke="#ffbd71" stroke-width="3" fill="#0b2938"/>
+<circle cx="785" cy="151" r="7" stroke="#ffbd71" stroke-width="3" fill="#0b2938"/>
+<circle cx="896" cy="172" r="7" stroke="#ffbd71" stroke-width="3" fill="#0b2938"/>
+<circle cx="1011" cy="74" r="7" stroke="#ffbd71" stroke-width="3" fill="#0b2938"/>
+<circle cx="1129" cy="97" r="7" stroke="#ffbd71" stroke-width="3" fill="#0b2938"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="62" y="52" width="39" height="4" rx="2" fill="#ffbd71"/>
+<text x="60" y="148" fill="#f4fbff" font-weight="700" font-size="82" letter-spacing="-3">Ali Mohamed</text>
+<text x="63" y="202" font-size="31" font-weight="400" fill="#9be4dd">Data Analyst &amp; BI Developer</text>
+</g></g></svg>
