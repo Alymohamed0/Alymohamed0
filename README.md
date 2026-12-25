@@ -24,3 +24,9 @@ I tested a gradient-boosted model on 234,136 trips from a later month. It reduce
 Our DEPI team built a wellness app that brings together exercise, mood, sleep and nutrition. I worked on emotion recognition in text and pose tracking for exercise feedback.
 
 [Open the app](https://depi-project-evxljr6suqta5fz9bcjmhn.streamlit.app/)  ·  [View the portfolio source](https://github.com/Alymohamed0/my-portfolio-)
+
+### [PlanVision 3D](https://github.com/Alymohamed0/PlanVision-3D)
+
+I built a computer vision application that converts 2D floor plans into interactive 3D models. It detects walls, rooms and openings with OpenCV, estimates room dimensions from the supplied scale, and displays the result in a Three.js viewer.
+
+[Explore the live sample viewer](https://alymohamed0.github.io/PlanVision-3D/)  ·  [Run on your own floor plans](https://github.com/Alymohamed0/PlanVision-3D#run-locally)
